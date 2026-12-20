@@ -1,4 +1,4 @@
-# Bulk TikTok Profiles Tracker👤👤👤👤
+# Bulk TikTok Profiles Tracker 👤👤👤👤👤👤
 
 An OpenCode / agent skill that tracks public TikTok profiles in bulk with the [Datapal API](https://datapal.dev).
 
@@ -7,7 +7,7 @@ Give your agent 15 profiles once. Every day it tells you, for each profile:
 - **Followers gained/lost** since the previous snapshot
 - **Likes gained** on that profile's latest video since the previous snapshot
 
-No HTML scraping, no dependencies (Python 3.9+ standard library only).
+No HTML scraping, no dependencies (Python 3.9+ standard library only). Report in ~16–17 seconds
 
 ---
 
@@ -227,7 +227,7 @@ Copy this folder into your agent's skills directory so it can load [`SKILL.md`](
 - [`examples/sample-reports/`](examples/sample-reports/) — captured day 1 and day 2 reports
 - [`tests/test_tracker.py`](tests/test_tracker.py) — offline tests (`python3 -m unittest discover -s tests`)
 
-## Contributing
+## Contributing 🙌🙌🙌
 
 Contributions are welcome: bug reports, ideas and pull requests.
 
@@ -239,8 +239,6 @@ Contributions are welcome: bug reports, ideas and pull requests.
     python3 -m unittest discover -s tests
    ```
 5. Open a pull request describing what changed and why.
-
-Never commit API keys, snapshots (`.tiktok-tracker/`) or real reports with private data.
 
 ## Notes
 
